@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">DayMate</string>
+    <string name="app_tagline">Your routine. Your time. Your progress.</string>
+    <string name="channel_silent_name">Silent Reminders</string>
+    <string name="channel_silent_desc">Gentle, sound-free check-in notifications for your chosen routines.</string>
+    <string name="channel_alarm_name">Sound Alarms</string>
+    <string name="channel_alarm_desc">Audible alarm alerts for routines where you explicitly enable sound.</string>
+</resources>

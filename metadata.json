@@ -1,0 +1,6 @@
+{
+  "name": "DayMate",
+  "description": "Your routine. Your time. Your progress. Offline-first daily routine tracker backed by local SQLite storage with separate silent reminders, sound alarms, and JSON backup/restore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
